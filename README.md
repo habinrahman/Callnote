@@ -587,7 +587,7 @@ Checked against this codebase and against https://callnote-ten.vercel.app/:
 
 ## Product decisions
 
-The assignment allowed the capture layer to be stubbed. This project did not spend the build on a production recording bot. It spent it on the hour after the call: what was said, what was decided, who owns the next step, and what can be sent as a link.
+This project did not spend the build on a production recording bot. It spent it on the hour after the call: what was said, what was decided, who owns the next step, and what can be sent as a link.
 
 Seeded meetings make the product reviewable without an account, an external model key, calendar OAuth, or a bot that joins a call. Northwind is the short, audible meeting. Checkout outage review is the longer one: about an hour, eight people, no audio file. Alex Rivera is the processing fixture and does not flip to Ready by itself. Helio and the Priya / Luis 1:1 fill out discovery and a one-to-one.
 
@@ -632,9 +632,6 @@ Sharing
 
 - Shared with me is the seeded meetings that have a clip. It is not a share inbox.
 
-## Assignment context
-
-The 8x brief asked for a meeting product and allowed the notetaker itself to be stubbed. Callnote uses its own layout, a real Next.js API, and Supabase for the seeded library and for action checks. The data is seeded and specific. Capture and calendar are demos, and the screens say so. The scope is the post-meeting workflow: playback, transcript, decisions, owners, persistence, search, highlights, and a public clip.
 
 ## Agent-assisted development
 
